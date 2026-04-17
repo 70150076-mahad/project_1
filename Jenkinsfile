@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-               url: 'https://github.com/70150076-mahad/project_1.git' 
+                    url: 'https://github.com/70150076-mahad/project_1.git'
             }
         }
 
@@ -21,12 +21,9 @@ pipeline {
         }
 
         stage('Run Application') {
-    steps {
-        sh '''
-            venv/bin/python app.py
-        '''
-    }
-}
+            steps {
+                sh '''
+                    venv/bin/python app.py
                 '''
             }
         }
