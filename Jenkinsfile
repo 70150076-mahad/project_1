@@ -21,9 +21,12 @@ pipeline {
         }
 
         stage('Run Application') {
-            steps {
-                sh '''
-                    python3 app.py
+    steps {
+        sh '''
+            venv/bin/python app.py
+        '''
+    }
+}
                 '''
             }
         }
